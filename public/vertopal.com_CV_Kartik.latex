@@ -1,0 +1,228 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{lmodern}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same} % disable monospaced font for URLs
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\textbf{ain}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
++91-9350936883
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+kartikjainn2003@gmail.com
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+github.com/kartik764
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+LinkedIn
+\end{quote}
+\end{minipage} \\
+\midrule()
+\endhead
+\bottomrule()
+\end{longtable}
+
+\begin{quote}
+\textbf{Professional Summary}
+
+Full Stack Developer with hands-on experience building web applications
+using React.js, TypeScript, Node.js, Ex-press.js, MongoDB, and
+PostgreSQL. Built and shipped real-time, multi-user applications through
+internships and independent projects, working with REST APIs, JWT
+authentication, and Socket.IO. Strong fundamentals in Data Structures,
+DBMS, and OOP, with a track record of learning fast and delivering
+working features end-to-end. Seeking a Software Development Engineer
+(SDE) role to grow as an engineer on a high-impact team.
+
+\textbf{Experience}
+\end{quote}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+\textbf{Web Development Intern}
+\end{quote}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+2025
+\end{minipage} \\
+\midrule()
+\endhead
+\bottomrule()
+\end{longtable}
+
+\begin{quote}
+\emph{Codespeedy Technologies Pvt. Ltd. (Remote)}\\
+• Worked on assigned web development tasks using HTML, CSS, JavaScript,
+and React.js.
+
+• Developed responsive web pages and reusable UI components following
+modern frontend development practices.• Strengthened understanding of
+component-based development, debugging, and code organization.
+
+• Collaborated remotely by completing assigned tasks and incorporating
+feedback from mentors.
+
+\textbf{C++ Developer Intern} 2024 \emph{Codespeedy Technologies Pvt.
+Ltd. (Remote)}\\
+• Solved programming problems and implemented algorithms using C++.
+
+• Applied Object-Oriented Programming (OOP) concepts and Standard
+Template Library (STL) in assigned tasks.• Improved problem-solving and
+debugging skills through regular coding assignments.
+
+• Wrote clean, readable, and maintainable code while following
+programming best practices.
+
+\textbf{Projects}
+\end{quote}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+\textbf{QuizArena -- Real-Time Multiplayer Quiz Platform}
+\end{quote}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+GitHub
+\end{minipage} \\
+\midrule()
+\endhead
+\bottomrule()
+\end{longtable}
+
+\begin{quote}
+\emph{React.js, TypeScript, Node.js, Express.js, MongoDB, Socket.IO,
+JWT}\\
+• Developed a real-time multiplayer quiz platform that enables users to
+create and join live quiz rooms, providing an interactive and
+collaborative quiz experience.
+
+• Designed a secure backend using Node.js, Express.js, and MongoDB with
+JWT-based authentication and protected REST APIs for user, room, and
+leaderboard management.
+
+• Engineered modular room creation, player management, and quiz session
+workflows following a scalable MERN architecture for maintainability.
+
+• Integrated Socket.IO to synchronize quiz events, player responses,
+scores, and room state across connected users in real time.
+
+\textbf{Tunesta -- Collaborative Music Streaming Platform}
+\emph{React.js, Node.js, Express.js, MongoDB, Socket.IO, Tailwind CSS}\\
+• Built a collaborative music streaming platform that enables multiple
+users to listen together through synchronized rooms with shared music
+queues.
+
+• Designed RESTful APIs using Node.js and Express.js for authentication,
+music upload, album management, and room operations with MongoDB
+integration.
+
+• Developed real-time room management and synchronized playback
+workflows using Socket.IO to provide a seamless collaborative listening
+experience.
+
+• Refactored the frontend into reusable React components and custom
+hooks while redesigning the interface with Tailwind CSS for improved
+scalability and maintainability.
+
+\textbf{Technical Skills}
+
+\textbf{Languages:} JavaScript (ES6+), TypeScript, C++, SQL\\
+\textbf{Frontend:} React.js, HTML5, CSS3, Tailwind CSS\\
+\textbf{Backend:} Node.js, Express.js, REST APIs, JWT Authentication,
+Socket.IO \textbf{Databases:} MongoDB, PostgreSQL\\
+\textbf{Developer Tools:} Git, GitHub, Postman, Vercel
+
+\textbf{Education}
+\end{quote}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+\textbf{Maharaja Surajmal Institute of Technology, Delhi} B.Tech in
+Electronics \& Communication Engineering
+\end{quote}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+2022 -- 2026\\
+CGPA: \textbf{8.9}
+\end{quote}\strut
+\end{minipage} \\
+\midrule()
+\endhead
+\bottomrule()
+\end{longtable}
+
+\end{document}
